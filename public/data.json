@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-12",
+  "generatedAt": "2026-12-11",
   "source": "data.xlsx",
-  "count": 407,
+  "count": 408,
   "members": [
     {
       "id": "1",
@@ -19,7 +19,7 @@
       "id": "2",
       "fullName": "Nguyễn Nhật Uyên",
       "name": "Uyên",
-      "nickName": "",
+      "nickName": "Nu",
       "position": "Lớp trưởng",
       "group": "Thích Yêu Thương, Nắng Yêu Thương, Tương Sinh",
       "year": "2020",
@@ -29,58 +29,10 @@
     },
     {
       "id": "3",
-      "fullName": "Nguyễn Thị Huỳnh Thanh",
-      "name": "Thanh",
-      "nickName": "",
-      "position": "Trưởng ban hậu cần",
-      "group": "Nắng Yêu Thương",
-      "year": "2023",
-      "note": "Má hồng 😳",
-      "img": "2023/NGUYEN_THI_HUYNH_THANH.webp",
-      "sortOrder": 3
-    },
-    {
-      "id": "4",
-      "fullName": "Đặng Hoàng Mỹ Chân",
-      "name": "Chân",
-      "nickName": "",
-      "position": "Trưởng ban hoạt náo",
-      "group": "Tương Sinh",
-      "year": "2023",
-      "note": "Chân Thiện Mỹ",
-      "img": "2023/DANG_HOANG_MY_CHAN.webp",
-      "sortOrder": 3
-    },
-    {
-      "id": "5",
-      "fullName": "Lê Thị Thuận Hóa",
-      "name": "Hóa",
-      "nickName": "HoaLe",
-      "position": "Trưởng ban tài chính",
-      "group": "Thích Yêu Thương",
-      "year": "2019",
-      "note": "Nàng thơ cây cỏ",
-      "img": "2019/LE_THI_THUAN_HOA.webp",
-      "sortOrder": 3
-    },
-    {
-      "id": "6",
-      "fullName": "Nguyễn Thị Nhật Anh",
-      "name": "Anh",
-      "nickName": "",
-      "position": "Trưởng ban trang trí",
-      "group": "Chánh Tâm Nhỏ",
-      "year": "2024",
-      "note": "bạn thân Minh Anh",
-      "img": "2024/NGUYEN_THI_NHAT_ANH.webp",
-      "sortOrder": 3
-    },
-    {
-      "id": "7",
       "fullName": "Lê Văn Huy",
       "name": "Huy",
       "nickName": "Huy Lê",
-      "position": "Trưởng ban truyền thông",
+      "position": "Trưởng Ban Truyền Thông",
       "group": "Thích Yêu Thương",
       "year": "2017",
       "note": "<s>yesterday</s> NOW <del>tomorrow</del>",
@@ -88,11 +40,59 @@
       "sortOrder": 3
     },
     {
+      "id": "4",
+      "fullName": "Nguyễn Thị Huỳnh Thanh",
+      "name": "Thanh",
+      "nickName": "Thenh",
+      "position": "Trưởng Ban Hậu Cần",
+      "group": "Nắng Yêu Thương",
+      "year": "2023",
+      "note": "Má hồng 😳",
+      "img": "2023/NGUYEN_THI_HUYNH_THANH.webp",
+      "sortOrder": 3
+    },
+    {
+      "id": "5",
+      "fullName": "Đặng Hoàng Mỹ Chân",
+      "name": "Chân",
+      "nickName": "",
+      "position": "Trưởng Ban Hoạt Náo",
+      "group": "Tương Sinh",
+      "year": "2023",
+      "note": "Chân Thiện Mỹ",
+      "img": "2023/DANG_HOANG_MY_CHAN.webp",
+      "sortOrder": 3
+    },
+    {
+      "id": "6",
+      "fullName": "Lê Thị Thuận Hóa",
+      "name": "Hóa",
+      "nickName": "HoaLe",
+      "position": "Trưởng Ban Tài Chính",
+      "group": "Thích Yêu Thương",
+      "year": "2019",
+      "note": "Nàng thơ cây cỏ",
+      "img": "2019/LE_THI_THUAN_HOA.webp",
+      "sortOrder": 3
+    },
+    {
+      "id": "7",
+      "fullName": "Nguyễn Thị Nhật Anh",
+      "name": "Anh",
+      "nickName": "",
+      "position": "Trưởng Ban Trang Trí",
+      "group": "Chánh Tâm Nhỏ",
+      "year": "2024",
+      "note": "bạn thân Minh Anh",
+      "img": "2024/NGUYEN_THI_NHAT_ANH.webp",
+      "sortOrder": 3
+    },
+    {
       "id": "8",
       "fullName": "Đậu Đoàn Hoàn Mỹ",
       "name": "Mỹ",
       "nickName": "Mỵ Mỵ",
-      "position": "Trưởng ban văn nghệ, thỉnh sư",
+      "position": "Trưởng Ban Văn Nghệ, Thỉnh Sư",
       "group": "Nắng Yêu Thương",
       "year": "2022",
       "note": "Nhỏ mà có võ",
@@ -104,7 +104,7 @@
       "fullName": "Trương Thị Phương Anh",
       "name": "Anh",
       "nickName": "Bơ Cena",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Hít Thở Mỉm Cười",
       "year": "2012",
       "note": "Chị Bơ",
@@ -116,7 +116,7 @@
       "fullName": "Trần Thị Xuân Diệu",
       "name": "Diệu",
       "nickName": "",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Chánh Tâm Nhỏ",
       "year": "2024",
       "note": "Nhà Thơ",
@@ -128,7 +128,7 @@
       "fullName": "Phạm Đức Định",
       "name": "Định",
       "nickName": "",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Tâm An",
       "year": "2024",
       "note": "JKL",
@@ -140,7 +140,7 @@
       "fullName": "Thân Trọng Quang Dũng",
       "name": "Dũng",
       "nickName": "",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Tâm An",
       "year": "2023",
       "note": "hoho",
@@ -152,7 +152,7 @@
       "fullName": "Nguyễn Thị Duyên",
       "name": "Duyên",
       "nickName": "Xô",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Thích Yêu Thương",
       "year": "2023",
       "note": "Xô Nguyễn",
@@ -164,7 +164,7 @@
       "fullName": "Trần Thị Hà",
       "name": "Hà",
       "nickName": "Trần Hà",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Tâm An",
       "year": "2022",
       "note": "Quảng Hồng",
@@ -176,7 +176,7 @@
       "fullName": "Phan Lê Xuân Hiếu",
       "name": "Hiếu",
       "nickName": "Híu",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Nắng Yêu Thương",
       "year": "2024",
       "note": "hihi",
@@ -188,7 +188,7 @@
       "fullName": "Trần Thị Thu Hương",
       "name": "Hương",
       "nickName": "",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Tương Sinh",
       "year": "2024",
       "note": "Hương Queen",
@@ -200,7 +200,7 @@
       "fullName": "Dương Thị Thu Huyền",
       "name": "Huyền",
       "nickName": "",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Tâm An",
       "year": "2022",
       "note": "<b>𝘽𝙚 𝙮𝙤𝙪𝙧𝙨𝙚𝙡𝙛, 𝙙𝙤𝙣'𝙩 𝙗𝙚 𝙖𝙣𝙮𝙤𝙣𝙚 𝙚𝙡𝙨𝙚</b>",
@@ -212,7 +212,7 @@
       "fullName": "Nguyễn Luýt",
       "name": "Luýt",
       "nickName": "Nhất Tam",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Tâm An",
       "year": "2024",
       "note": "Nguyện người thường An 🍀",
@@ -224,7 +224,7 @@
       "fullName": "Tôn Nữ Yến Ngọc",
       "name": "Ngọc",
       "nickName": "",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Hít Thở Mỉm Cười",
       "year": "2024",
       "note": "Sống cùng cảm xúc",
@@ -236,7 +236,7 @@
       "fullName": "Trần Nguyễn Ánh Nguyệt",
       "name": "Nguyệt",
       "nickName": "",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Tương Sinh",
       "year": "2024",
       "note": "Chị Ánh Nhi",
@@ -248,7 +248,7 @@
       "fullName": "Huỳnh Nguyễn Tâm Nhã",
       "name": "Nhã",
       "nickName": "",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Chánh Tâm Nhỏ",
       "year": "2023",
       "note": "Bộ trưởng bộ ngoại giao",
@@ -260,7 +260,7 @@
       "fullName": "Nguyễn Hồ Thảo Nhi",
       "name": "Nhi",
       "nickName": "Pho",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Tương Sinh",
       "year": "2022",
       "note": "trong veo",
@@ -272,7 +272,7 @@
       "fullName": "Trần Nguyễn Ánh Nhi",
       "name": "Nhi",
       "nickName": "",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Thích Yêu Thương",
       "year": "2024",
       "note": "Em Ánh Nguyệt",
@@ -284,7 +284,7 @@
       "fullName": "Nguyễn Thị Dạ Thảo",
       "name": "Thảo",
       "nickName": "Nai",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Chánh Tâm Nhỏ",
       "year": "2024",
       "note": "Con Nai vàng ngơ ngác",
@@ -296,7 +296,7 @@
       "fullName": "Phan Việt Thi",
       "name": "Thi",
       "nickName": "Nhật Diệp",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Thích Yêu Thương",
       "year": "2023",
       "note": "Lá được ánh nắng chiếu vào 🌿",
@@ -308,7 +308,7 @@
       "fullName": "Nguyễn Thị Nhật Trâm",
       "name": "Trâm",
       "nickName": "Na",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Tương Sinh",
       "year": "2021",
       "note": "Nhat Tram",
@@ -320,7 +320,7 @@
       "fullName": "Lê Huyền Trang",
       "name": "Trang",
       "nickName": "",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Thích Yêu Thương",
       "year": "2023",
       "note": "Hướng nội",
@@ -332,7 +332,7 @@
       "fullName": "Trần Thị Thanh Tuyền",
       "name": "Tuyền",
       "nickName": "",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Tương Sinh",
       "year": "2022",
       "note": "Nậnn",
@@ -344,7 +344,7 @@
       "fullName": "Nguyễn Phan Bảo Uyên",
       "name": "Uyên",
       "nickName": "",
-      "position": "Ban chấp hành",
+      "position": "Ban Chấp Hành",
       "group": "Hít Thở Mỉm Cười",
       "year": "2024",
       "note": "🧶",
@@ -356,7 +356,7 @@
       "fullName": "Nguyễn Lê Hồng Ngọc",
       "name": "Ngọc",
       "nickName": "Nơ🌝",
-      "position": "Ban chấp hành 2020-2024",
+      "position": "Ban Chấp Hành 2020-2024",
       "group": "Hít Thở Mỉm Cười",
       "year": "2018",
       "note": "Quảng Châu",
@@ -368,7 +368,7 @@
       "fullName": "Ngô Thị Bảo Trân",
       "name": "Trân",
       "nickName": "",
-      "position": "Ban chấp hành 2020-2024",
+      "position": "Ban Chấp Hành 2020-2024",
       "group": "Tương Sinh",
       "year": "2019",
       "note": "Cô gái lúm đồng tiền 🪙",
@@ -380,7 +380,7 @@
       "fullName": "Nguyễn Nhật Linh",
       "name": "Linh",
       "nickName": "",
-      "position": "Ban chấp hành 2021-2024",
+      "position": "Ban Chấp Hành 2021-2024",
       "group": "Thích Yêu Thương",
       "year": "2020",
       "note": "Bớt nghe, bớt nói, bớt nhìn. Giữ tâm thanh tịnh mới là thảnh thơi.",
@@ -392,7 +392,7 @@
       "fullName": "Nguyễn Thị Mỹ Nhàn",
       "name": "Nhàn",
       "nickName": "",
-      "position": "Ban chấp hành 2021-2024",
+      "position": "Ban Chấp Hành 2021-2024",
       "group": "Nắng Yêu Thương",
       "year": "2020",
       "note": "Nhuận Niệm",
@@ -404,7 +404,7 @@
       "fullName": "Phan Thị Cẩm Nhi",
       "name": "Nhi",
       "nickName": "Nhem cute",
-      "position": "Ban chấp hành 2021-2024",
+      "position": "Ban Chấp Hành 2021-2024",
       "group": "Tâm An",
       "year": "2021",
       "note": "Nhuận Hỷ",
@@ -416,7 +416,7 @@
       "fullName": "Trần Xuân Trung",
       "name": "Trung",
       "nickName": "",
-      "position": "Ban chấp hành 2021-2024",
+      "position": "Ban Chấp Hành 2021-2024",
       "group": "Tâm An",
       "year": "2020",
       "note": "Nhuận Đức",
@@ -428,7 +428,7 @@
       "fullName": "Trần Thị Quỳnh Phương",
       "name": "Phương",
       "nickName": "",
-      "position": "Ban chấp hành 2022-2023",
+      "position": "Ban Chấp Hành 2022-2023",
       "group": "Hít Thở Mỉm Cười",
       "year": "2021",
       "note": "Mãi yêu Chánh Tâm",
@@ -440,7 +440,7 @@
       "fullName": "Hồ Thị Châu Linh",
       "name": "Linh",
       "nickName": "",
-      "position": "Ban chấp hành 2022-2025",
+      "position": "Ban Chấp Hành 2022-2025",
       "group": "Tương Sinh",
       "year": "2022",
       "note": "Cá thích chơi",
@@ -452,7 +452,7 @@
       "fullName": "Nguyễn Thị Ngọc Ánh",
       "name": "Ánh",
       "nickName": "Énn énnnnn",
-      "position": "Ban chấp hành 2023-2024",
+      "position": "Ban Chấp Hành 2023-2024",
       "group": "Thích Yêu Thương",
       "year": "2022",
       "note": "Mặt trời nhỏo",
@@ -464,7 +464,7 @@
       "fullName": "Phan Thị Phương Anh",
       "name": "Anh",
       "nickName": "Sô",
-      "position": "Ban chấp hành 2023-2025",
+      "position": "Ban Chấp Hành 2023-2025",
       "group": "Chánh Tâm Nhỏ",
       "year": "2022",
       "note": "Sony Phan",
@@ -476,7 +476,7 @@
       "fullName": "Trần  Thị Như Giao",
       "name": "Giao",
       "nickName": "",
-      "position": "Ban chấp hành 2023-2025",
+      "position": "Ban Chấp Hành 2023-2025",
       "group": "Hít Thở Mỉm Cười",
       "year": "2022",
       "note": "Tử tế",
@@ -488,7 +488,7 @@
       "fullName": "Nguyễn Đăng Huy",
       "name": "Huy",
       "nickName": "",
-      "position": "Ban chấp hành 2023-2025",
+      "position": "Ban Chấp Hành 2023-2025",
       "group": "Chánh Tâm Nhỏ",
       "year": "2020",
       "note": "Chú Huy",
@@ -500,7 +500,7 @@
       "fullName": "Nguyễn Ngọc Kỳ Duyên",
       "name": "Duyên",
       "nickName": "",
-      "position": "Ban chấp hành 2024-2025",
+      "position": "Ban Chấp Hành 2024-2025",
       "group": "Hít Thở Mỉm Cười",
       "year": "2023",
       "note": "🍓",
@@ -1256,7 +1256,7 @@
       "fullName": "Nguyễn Thị Thanh Phương",
       "name": "Phương",
       "nickName": "Bơ nhỏ",
-      "position": "Ban chấp hành 2020-2024",
+      "position": "Ban Chấp Hành 2020-2024",
       "group": "Tương Sinh",
       "year": "2018",
       "note": "Quảng Mỹ",
@@ -1268,7 +1268,7 @@
       "fullName": "Bạch Thị Thu Thảo",
       "name": "Thảo",
       "nickName": "Tabi",
-      "position": "Ban chấp hành 2022-2024",
+      "position": "Ban Chấp Hành 2022-2024",
       "group": "Nắng Yêu Thương",
       "year": "2021",
       "note": "Thảo Tabi",
@@ -1280,7 +1280,7 @@
       "fullName": "Nguyễn Khánh Hà",
       "name": "Hà",
       "nickName": "",
-      "position": "Ban chấp hành 2022-2025",
+      "position": "Ban Chấp Hành 2022-2025",
       "group": "Nắng Yêu Thương",
       "year": "2021",
       "note": "oyoui",
@@ -1292,7 +1292,7 @@
       "fullName": "Lê Thị Diễm My",
       "name": "My",
       "nickName": "Mymyno",
-      "position": "Ban chấp hành 2023-2024",
+      "position": "Ban Chấp Hành 2023-2024",
       "group": "Tâm An",
       "year": "2022",
       "note": "Nhuận Hiền",
@@ -1304,7 +1304,7 @@
       "fullName": "Hoàng Thị Diệu Ái",
       "name": "Ái",
       "nickName": "",
-      "position": "Ban chấp hành 2024-2025",
+      "position": "Ban Chấp Hành 2024-2025",
       "group": "Tâm An",
       "year": "2023",
       "note": "Hậu cần khó - có chị Ái",
@@ -1316,7 +1316,7 @@
       "fullName": "Phạm Hoàng Anh",
       "name": "Anh",
       "nickName": "",
-      "position": "Ban chấp hành 2024-2025",
+      "position": "Ban Chấp Hành 2024-2025",
       "group": "Nắng Yêu Thương",
       "year": "2023",
       "note": "Hoàng Anh",
@@ -1376,7 +1376,7 @@
       "fullName": "Thân An Tường Nhi",
       "name": "Nhi",
       "nickName": "",
-      "position": "Ban cố vấn",
+      "position": "Ban Cố vấn",
       "group": "Hít Thở Mỉm Cười",
       "year": "Không rõ",
       "note": "Vân Du",
@@ -1472,7 +1472,7 @@
       "fullName": "Nguyễn Đăng Hoàng Phúc",
       "name": "Phúc",
       "nickName": "Bun",
-      "position": "Ban chấp hành 2023",
+      "position": "Ban Chấp Hành 2023",
       "group": "Hít Thở Mỉm Cười",
       "year": "2017",
       "note": "Nhuận Hạnh",
@@ -4145,6 +4145,18 @@
     },
     {
       "id": "346",
+      "fullName": "Trần Như Khánh",
+      "name": "Khánh",
+      "nickName": "Nhuan Niem",
+      "position": "Thành viên",
+      "group": "Hít Thở Mỉm Cười",
+      "year": "Không rõ",
+      "note": "",
+      "img": "",
+      "sortOrder": 9
+    },
+    {
+      "id": "347",
       "fullName": "Huyền Tôn Nữ Tịnh An",
       "name": "An",
       "nickName": "",
@@ -4156,7 +4168,7 @@
       "sortOrder": 10
     },
     {
-      "id": "347",
+      "id": "348",
       "fullName": "Lê Thế An",
       "name": "An",
       "nickName": "",
@@ -4168,7 +4180,7 @@
       "sortOrder": 10
     },
     {
-      "id": "348",
+      "id": "349",
       "fullName": "Ba Ba",
       "name": "Ba",
       "nickName": "",
@@ -4180,7 +4192,7 @@
       "sortOrder": 10
     },
     {
-      "id": "349",
+      "id": "350",
       "fullName": "Mai Khắc Bá",
       "name": "Bá",
       "nickName": "",
@@ -4192,19 +4204,19 @@
       "sortOrder": 10
     },
     {
-      "id": "350",
+      "id": "351",
       "fullName": "Hoàng Thị Khánh Băng",
       "name": "Băng",
       "nickName": "",
       "position": "Thành viên",
-      "group": "Chưa có nhóm",
+      "group": "Nắng Yêu Thương",
       "year": "Không rõ",
       "note": "-",
       "img": "",
       "sortOrder": 10
     },
     {
-      "id": "351",
+      "id": "352",
       "fullName": "Nguyễn Duy Anh Bửu",
       "name": "Bửu",
       "nickName": "",
@@ -4216,7 +4228,7 @@
       "sortOrder": 10
     },
     {
-      "id": "352",
+      "id": "353",
       "fullName": "Linh Chiêu",
       "name": "Chiêu",
       "nickName": "",
@@ -4228,7 +4240,7 @@
       "sortOrder": 10
     },
     {
-      "id": "353",
+      "id": "354",
       "fullName": "Nguyễn Thị Đông",
       "name": "Đông",
       "nickName": "",
@@ -4240,7 +4252,7 @@
       "sortOrder": 10
     },
     {
-      "id": "354",
+      "id": "355",
       "fullName": "Ngô Nghĩa Đức",
       "name": "Đức",
       "nickName": "",
@@ -4252,7 +4264,7 @@
       "sortOrder": 10
     },
     {
-      "id": "355",
+      "id": "356",
       "fullName": "Đoàn Minh Dũng",
       "name": "Dũng",
       "nickName": "",
@@ -4264,7 +4276,7 @@
       "sortOrder": 10
     },
     {
-      "id": "356",
+      "id": "357",
       "fullName": "Lý Thị Hồng Hà",
       "name": "Hà",
       "nickName": "",
@@ -4276,7 +4288,7 @@
       "sortOrder": 10
     },
     {
-      "id": "357",
+      "id": "358",
       "fullName": "Nguyễn Thị Ngọc Hà",
       "name": "Hà",
       "nickName": "",
@@ -4288,7 +4300,7 @@
       "sortOrder": 10
     },
     {
-      "id": "358",
+      "id": "359",
       "fullName": "Lê Thị Tố Hảo",
       "name": "Hảo",
       "nickName": "",
@@ -4300,7 +4312,7 @@
       "sortOrder": 10
     },
     {
-      "id": "359",
+      "id": "360",
       "fullName": "Hà Thị Thu Hiền",
       "name": "Hiền",
       "nickName": "",
@@ -4312,10 +4324,10 @@
       "sortOrder": 10
     },
     {
-      "id": "360",
+      "id": "361",
       "fullName": "Mai Xuân Hoàng",
       "name": "Hoàng",
-      "nickName": "",
+      "nickName": "Bò",
       "position": "Thành viên",
       "group": "Nắng Yêu Thương",
       "year": "Không rõ",
@@ -4324,7 +4336,7 @@
       "sortOrder": 10
     },
     {
-      "id": "361",
+      "id": "362",
       "fullName": "Ngô Thị Minh Huệ",
       "name": "Huệ",
       "nickName": "",
@@ -4336,7 +4348,7 @@
       "sortOrder": 10
     },
     {
-      "id": "362",
+      "id": "363",
       "fullName": "Huỳnh Kim Hưng",
       "name": "Hưng",
       "nickName": "",
@@ -4348,7 +4360,7 @@
       "sortOrder": 10
     },
     {
-      "id": "363",
+      "id": "364",
       "fullName": "Hoàng Thanh Hương",
       "name": "Hương",
       "nickName": "",
@@ -4360,7 +4372,7 @@
       "sortOrder": 10
     },
     {
-      "id": "364",
+      "id": "365",
       "fullName": "Đỗ Huy",
       "name": "Huy",
       "nickName": "",
@@ -4372,7 +4384,7 @@
       "sortOrder": 10
     },
     {
-      "id": "365",
+      "id": "366",
       "fullName": "Nguyễn Phước Bảo Huy",
       "name": "Huy",
       "nickName": "",
@@ -4384,7 +4396,7 @@
       "sortOrder": 10
     },
     {
-      "id": "366",
+      "id": "367",
       "fullName": "Nguyễn Thị Diễm Huyền",
       "name": "Huyền",
       "nickName": "",
@@ -4396,7 +4408,7 @@
       "sortOrder": 10
     },
     {
-      "id": "367",
+      "id": "368",
       "fullName": "Lê Đình Anh Kiệt",
       "name": "Kiệt",
       "nickName": "",
@@ -4408,7 +4420,7 @@
       "sortOrder": 10
     },
     {
-      "id": "368",
+      "id": "369",
       "fullName": "Huỳnh Thị Xuân Lài",
       "name": "Lài",
       "nickName": "",
@@ -4420,7 +4432,7 @@
       "sortOrder": 10
     },
     {
-      "id": "369",
+      "id": "370",
       "fullName": "Huỳnh Thị Mỹ Lệ",
       "name": "Lệ",
       "nickName": "",
@@ -4432,7 +4444,7 @@
       "sortOrder": 10
     },
     {
-      "id": "370",
+      "id": "371",
       "fullName": "Lê Thị Liên",
       "name": "Liên",
       "nickName": "",
@@ -4444,7 +4456,7 @@
       "sortOrder": 10
     },
     {
-      "id": "371",
+      "id": "372",
       "fullName": "Hoàng Ngọc Nhật Linh",
       "name": "Linh",
       "nickName": "",
@@ -4456,7 +4468,7 @@
       "sortOrder": 10
     },
     {
-      "id": "372",
+      "id": "373",
       "fullName": "Lê Thanh Long",
       "name": "Long",
       "nickName": "",
@@ -4468,7 +4480,7 @@
       "sortOrder": 10
     },
     {
-      "id": "373",
+      "id": "374",
       "fullName": "Ngô Bảo Long",
       "name": "Long",
       "nickName": "",
@@ -4480,7 +4492,7 @@
       "sortOrder": 10
     },
     {
-      "id": "374",
+      "id": "375",
       "fullName": "Nguyễn Hoàng Long",
       "name": "Long",
       "nickName": "",
@@ -4492,7 +4504,7 @@
       "sortOrder": 10
     },
     {
-      "id": "375",
+      "id": "376",
       "fullName": "Bùi Văn Luyến",
       "name": "Luyến",
       "nickName": "",
@@ -4504,7 +4516,7 @@
       "sortOrder": 10
     },
     {
-      "id": "376",
+      "id": "377",
       "fullName": "Lê Kim Mẫn",
       "name": "Mẫn",
       "nickName": "",
@@ -4516,7 +4528,7 @@
       "sortOrder": 10
     },
     {
-      "id": "377",
+      "id": "378",
       "fullName": "Lê Quang Minh",
       "name": "Minh",
       "nickName": "",
@@ -4528,7 +4540,7 @@
       "sortOrder": 10
     },
     {
-      "id": "378",
+      "id": "379",
       "fullName": "Lê Hoàng Mỹ",
       "name": "Mỹ",
       "nickName": "",
@@ -4540,7 +4552,7 @@
       "sortOrder": 10
     },
     {
-      "id": "379",
+      "id": "380",
       "fullName": "Nguyễn Thị Ánh Ngân",
       "name": "Ngân",
       "nickName": "",
@@ -4552,7 +4564,7 @@
       "sortOrder": 10
     },
     {
-      "id": "380",
+      "id": "381",
       "fullName": "Hoàng Thị Ngọc",
       "name": "Ngọc",
       "nickName": "",
@@ -4564,7 +4576,7 @@
       "sortOrder": 10
     },
     {
-      "id": "381",
+      "id": "382",
       "fullName": "Nguyễn Hứu Uyên Nguyên",
       "name": "Nguyên",
       "nickName": "",
@@ -4576,7 +4588,7 @@
       "sortOrder": 10
     },
     {
-      "id": "382",
+      "id": "383",
       "fullName": "Đặng Thị Xuân Nhàn",
       "name": "Nhàn",
       "nickName": "",
@@ -4588,7 +4600,7 @@
       "sortOrder": 10
     },
     {
-      "id": "383",
+      "id": "384",
       "fullName": "Nguyễn Long Nhật",
       "name": "Nhật",
       "nickName": "",
@@ -4600,7 +4612,7 @@
       "sortOrder": 10
     },
     {
-      "id": "384",
+      "id": "385",
       "fullName": "Huỳnh Thị Yến Nhi",
       "name": "Nhi",
       "nickName": "",
@@ -4612,7 +4624,7 @@
       "sortOrder": 10
     },
     {
-      "id": "385",
+      "id": "386",
       "fullName": "Nguyễn Châu Bảo Nhi",
       "name": "Nhi",
       "nickName": "",
@@ -4624,7 +4636,7 @@
       "sortOrder": 10
     },
     {
-      "id": "386",
+      "id": "387",
       "fullName": "Lê Thị Phong Nho",
       "name": "Nho",
       "nickName": "",
@@ -4636,7 +4648,7 @@
       "sortOrder": 10
     },
     {
-      "id": "387",
+      "id": "388",
       "fullName": "Đỗ Huỳnh Như",
       "name": "Như",
       "nickName": "",
@@ -4648,7 +4660,7 @@
       "sortOrder": 10
     },
     {
-      "id": "388",
+      "id": "389",
       "fullName": "Nguyễn Tâm Phương",
       "name": "Phương",
       "nickName": "",
@@ -4660,7 +4672,7 @@
       "sortOrder": 10
     },
     {
-      "id": "389",
+      "id": "390",
       "fullName": "Nguyễn Hồng Quân",
       "name": "Quân",
       "nickName": "",
@@ -4672,7 +4684,7 @@
       "sortOrder": 10
     },
     {
-      "id": "390",
+      "id": "391",
       "fullName": "Nguyễn Đăng Quang",
       "name": "Quang",
       "nickName": "",
@@ -4684,7 +4696,7 @@
       "sortOrder": 10
     },
     {
-      "id": "391",
+      "id": "392",
       "fullName": "Nguyễn Phước Quý Quang",
       "name": "Quang",
       "nickName": "",
@@ -4696,11 +4708,11 @@
       "sortOrder": 10
     },
     {
-      "id": "392",
+      "id": "393",
       "fullName": "Ngô Văn Quyền",
       "name": "Quyền",
-      "nickName": "",
-      "position": "Thành viên",
+      "nickName": "Ngo Quyen",
+      "position": "Ban Cố Vấn",
       "group": "Chưa có nhóm",
       "year": "Không rõ",
       "note": "-",
@@ -4708,7 +4720,7 @@
       "sortOrder": 10
     },
     {
-      "id": "393",
+      "id": "394",
       "fullName": "Chế Quang Sang",
       "name": "Sang",
       "nickName": "",
@@ -4720,7 +4732,7 @@
       "sortOrder": 10
     },
     {
-      "id": "394",
+      "id": "395",
       "fullName": "Nguyen Thi Sen",
       "name": "Sen",
       "nickName": "",
@@ -4732,7 +4744,7 @@
       "sortOrder": 10
     },
     {
-      "id": "395",
+      "id": "396",
       "fullName": "Nguyễn Đắc Tài",
       "name": "Tài",
       "nickName": "",
@@ -4744,7 +4756,7 @@
       "sortOrder": 10
     },
     {
-      "id": "396",
+      "id": "397",
       "fullName": "Nguyễn Ngọc Thắng",
       "name": "Thắng",
       "nickName": "",
@@ -4756,7 +4768,7 @@
       "sortOrder": 10
     },
     {
-      "id": "397",
+      "id": "398",
       "fullName": "Lê Thị Kim Thanh",
       "name": "Thanh",
       "nickName": "",
@@ -4768,7 +4780,7 @@
       "sortOrder": 10
     },
     {
-      "id": "398",
+      "id": "399",
       "fullName": "Huỳnh Thị Quỳnh Thi",
       "name": "Thi",
       "nickName": "",
@@ -4780,7 +4792,7 @@
       "sortOrder": 10
     },
     {
-      "id": "399",
+      "id": "400",
       "fullName": "Dương Công Thương",
       "name": "Thương",
       "nickName": "",
@@ -4792,7 +4804,7 @@
       "sortOrder": 10
     },
     {
-      "id": "400",
+      "id": "401",
       "fullName": "Nguyễn Thị Diễm Thương",
       "name": "Thương",
       "nickName": "",
@@ -4804,7 +4816,7 @@
       "sortOrder": 10
     },
     {
-      "id": "401",
+      "id": "402",
       "fullName": "La Thị Thủy Tiên",
       "name": "Tiên",
       "nickName": "",
@@ -4816,7 +4828,7 @@
       "sortOrder": 10
     },
     {
-      "id": "402",
+      "id": "403",
       "fullName": "Nguyễn Đăng Trung Tiến",
       "name": "Tiến",
       "nickName": "",
@@ -4828,7 +4840,7 @@
       "sortOrder": 10
     },
     {
-      "id": "403",
+      "id": "404",
       "fullName": "Lê Thị Thúy Trinh",
       "name": "Trinh",
       "nickName": "",
@@ -4840,7 +4852,7 @@
       "sortOrder": 10
     },
     {
-      "id": "404",
+      "id": "405",
       "fullName": "Điểu Thị Thu Uyên",
       "name": "Uyên",
       "nickName": "",
@@ -4852,7 +4864,7 @@
       "sortOrder": 10
     },
     {
-      "id": "405",
+      "id": "406",
       "fullName": "Nguyễn Thảo Uyên",
       "name": "Uyên",
       "nickName": "Xanh rêu",
@@ -4864,7 +4876,7 @@
       "sortOrder": 10
     },
     {
-      "id": "406",
+      "id": "407",
       "fullName": "Hoàng Hữu Tuấn Vũ",
       "name": "Vũ",
       "nickName": "TVũ 4S",
@@ -4876,7 +4888,7 @@
       "sortOrder": 10
     },
     {
-      "id": "407",
+      "id": "408",
       "fullName": "Mai Thị Hải Yến",
       "name": "Yến",
       "nickName": "",
