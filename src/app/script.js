@@ -37,12 +37,16 @@ const DOM_CACHE = {
 
     // Music player elements / Các phần tử trình phát nhạc
     bgMusic: null,
+    confessionToggle: null,
     musicToggle: null,
     musicIcon: null,
     musicTooltip: null,
     volumeSlider: null,
     volumeValue: null,
     volumeControl: null,
+
+    // Scroll to top button / Nút về đầu trang
+    scrollTop: null,
 
     // Initialize all cached elements / Khởi tạo tất cả các phần tử được lưu trữ
     init() {
@@ -58,12 +62,14 @@ const DOM_CACHE = {
         this.prevYears = document.getElementById("prev-years");
         this.nextYears = document.getElementById("next-years");
         this.bgMusic = document.getElementById("bg-music");
+        this.confessionToggle = document.getElementById("confession-toggle");
         this.musicToggle = document.getElementById("music-toggle");
         this.musicIcon = document.getElementById("music-icon");
         this.musicTooltip = document.getElementById("music-tooltip");
         this.volumeSlider = document.getElementById("volume-slider");
         this.volumeValue = document.getElementById("volume-value");
         this.volumeControl = document.getElementById("volume-control");
+        this.scrollTop = document.getElementById("scroll-top");
     }
 };
 
@@ -271,6 +277,8 @@ const startApp = async () => {
     initLotusEffect(); // Initialize lotus animation effect / Khởi tạo hiệu ứng hoạt ảnh hoa sen
     initMusic(); // Initialize music player controls / Khởi tạo điều khiển trình phát nhạc
     initEvents(); // Setup all event listeners / Thiết lập tất cả các trình nghe sự kiện
+    initFabMenu(); // Setup floating action menu / Thiết lập menu hành động nổi
+    initScrollTop(); // Setup scroll-to-top button / Thiết lập nút về đầu trang
     lucide.createIcons(); // Create all icons from lucide library / Tạo tất cả các biểu tượng từ thư viện lucide
     Toast.init(); // Initialize toast notifications / Khởi tạo thông báo toast
 };
@@ -352,7 +360,13 @@ function initEvents() {
     // Items per page listener / Trình nghe số lượng mục trên mỗi trang
     DOM_CACHE.limitSelect.addEventListener("change", (e) => {
         wrapWithLoader(() => {
-            itemsPerPage = parseInt(e.target.value);
+            // "all" shows every member on one page. MAX_SAFE_INTEGER (not Infinity):
+            // 0 * Infinity = NaN would empty the grid, this sentinel keeps the math valid
+            // "all" hiển thị tất cả thành viên trong một trang. Dùng MAX_SAFE_INTEGER thay vì
+            // Infinity vì 0 * Infinity = NaN sẽ làm rỗng lưới, sentinel này giữ phép tính hợp lệ
+            itemsPerPage = e.target.value === Constant.SHOW_ALL_PAGES
+                ? Number.MAX_SAFE_INTEGER
+                : parseInt(e.target.value);
             currentPage = 1; // Reset to first page when changing page size / Đặt lại trang đầu tiên khi thay đổi kích thước trang
             updateDisplay();
         });
@@ -373,6 +387,35 @@ function initEvents() {
             renderYearTabs();
         }
     });
+
+    // Swipe gesture on year tabs for touch devices / Cử chỉ vuốt trên tab năm cho thiết bị cảm ứng
+    let touchStartX = 0;
+    let touchStartY = 0;
+
+    DOM_CACHE.tabsContainer.addEventListener("touchstart", (e) => {
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+    }, { passive: true });
+
+    DOM_CACHE.tabsContainer.addEventListener("touchend", (e) => {
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        const dy = e.changedTouches[0].clientY - touchStartY;
+        const SWIPE_THRESHOLD = 50; // Minimum horizontal distance to count as a swipe / Khoảng cách ngang tối thiểu để tính là một cú vuốt
+
+        // Ignore short or mostly-vertical touches (e.g. page scrolling) / Bỏ qua chạm ngắn hoặc chủ yếu theo chiều dọc (ví dụ: cuộn trang)
+        if (Math.abs(dx) < SWIPE_THRESHOLD || Math.abs(dx) <= Math.abs(dy)) return;
+
+        const limit = getLimit();
+        if (dx < 0 && (yearPageIndex + 1) * limit < allYears.length) {
+            // Swipe left -> next page / Vuốt sang trái -> trang sau
+            yearPageIndex++;
+            renderYearTabs();
+        } else if (dx > 0 && yearPageIndex > 0) {
+            // Swipe right -> previous page / Vuốt sang phải -> trang trước
+            yearPageIndex--;
+            renderYearTabs();
+        }
+    }, { passive: true });
 }
 
 /* =======================
@@ -521,6 +564,58 @@ function updateMusicUI(isPlaying) {
             </svg>
         `;
     }
+}
+
+/* =======================
+     FLOATING ACTION MENU / MENU HÀNH ĐỘNG NỔI
+     One handle button opening a list of actions (send message, music)
+     Một nút chính mở danh sách hành động (gửi lời nhắn, nhạc)
+======================= */
+function initFabMenu() {
+    const menu = document.getElementById("fab-menu");
+    const handle = document.getElementById("fab-toggle");
+
+    const setOpen = (open) => {
+        menu.classList.toggle("open", open);
+        handle.classList.toggle("open", open);
+        handle.setAttribute("aria-expanded", String(open));
+    };
+
+    // Main handle toggles the list / Nút chính bật/tắt danh sách
+    handle.addEventListener("click", (e) => {
+        e.stopPropagation();
+        setOpen(!menu.classList.contains("open"));
+    });
+
+    // Clicking outside closes the list / Bấm ra ngoài sẽ đóng danh sách
+    document.addEventListener("click", (e) => {
+        if (!e.target.closest("#fab-container")) setOpen(false);
+    });
+
+    // Close the list after sending a message / Đóng danh sách sau khi gửi lời nhắn
+    DOM_CACHE.confessionToggle.addEventListener("click", () => setOpen(false));
+}
+
+/* =======================
+     SCROLL TO TOP / VỀ ĐẦU TRANG
+     Dedicated button next to the action menu, appears only after scrolling
+     Nút riêng cạnh menu hành động, chỉ hiện sau khi cuộn trang
+======================= */
+function initScrollTop() {
+    const btn = DOM_CACHE.scrollTop;
+    const SHOW_AFTER = 320; // Scroll depth (px) before the button appears / Độ sâu cuộn (px) trước khi nút xuất hiện
+
+    btn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // Show/hide based on scroll depth, passive for scroll performance
+    // Hiện/ẩn theo độ sâu cuộn, passive để không ảnh hưởng hiệu suất cuộn
+    const toggleVisibility = () => {
+        btn.classList.toggle("scroll-top-hidden", window.scrollY < SHOW_AFTER);
+    };
+    toggleVisibility(); // Correct initial state (e.g. page reloaded mid-scroll) / Trạng thái ban đầu đúng (ví dụ reload giữa trang)
+    window.addEventListener("scroll", toggleVisibility, { passive: true });
 }
 
 /* =======================
@@ -813,6 +908,21 @@ function applySort(members) {
      Functions for rendering member cards and empty states
      Các hàm để hiển thị thẻ thành viên và trạng thái trống
 ======================= */
+// Color variant class for a member's group tag (see Constant.GROUP_COLORS)
+// For multi-group members the first listed group decides the color;
+// unknown or empty groups keep the default orange tag
+// Biến thể màu cho nhãn nhóm trên thẻ (xem Constant.GROUP_COLORS)
+// Thành viên thuộc nhiều nhóm lấy màu của nhóm đầu tiên;
+// nhóm trống hoặc lạ giữ cam mặc định
+function getGroupTagClass(group) {
+    if (!group) return "";
+    const first = group.split(",")[0].trim().toLowerCase();
+    for (const [name, key] of Object.entries(Constant.GROUP_COLORS)) {
+        if (name.toLowerCase() === first) return `group-tag-${key}`;
+    }
+    return "";
+}
+
 // Render a single member profile card with search highlighting / Hiển thị một thẻ hồ sơ thành viên với làm nổi bật tìm kiếm
 // User-controlled fields are escaped to prevent HTML injection; `note` is kept raw
 // intentionally because the data owner embeds links there
@@ -823,6 +933,9 @@ function renderMemberCard(m) {
         ? Constant.DEFAULT_AVATAR
         : m.img;
 
+    // Group tag color variant / Biến thể màu nhãn nhóm
+    const groupTagClass = getGroupTagClass(m.group);
+
     // Highlight search terms in member name / Làm nổi bật các thuật ngữ tìm kiếm trong tên thành viên
     const displayName = m.nickName && m.nickName.trim() !== ""
         ? `${m.fullName} (${m.nickName})`
@@ -830,8 +943,15 @@ function renderMemberCard(m) {
     const highlightedName = highlightText(escapeHtml(displayName), searchQuery);
     const highlightedPosition = highlightText(escapeHtml(m.position), searchQuery);
 
+    // Admission year badge, hidden when missing or not numeric / Nhãn năm kết nạp, ẩn khi thiếu hoặc không phải số
+    const isValidYear = m.year !== null && m.year !== undefined && m.year !== "" && !Number.isNaN(Number(m.year));
+    const yearBadge = isValidYear
+        ? `<span class="year-badge">${escapeHtml(String(m.year))}</span>`
+        : "";
+
     return `
         <div class="profile-card fade-in">
+            ${yearBadge}
             <div class="image-outer img-skeleton">
                 <img src="${escapeHtml(imageSrc)}" loading="lazy" decoding="async" alt="${escapeHtml(displayName)}" class="profile-img opacity-0" width="150" height="150"
                 onerror="this.onerror=null; this.src='${Constant.DEFAULT_AVATAR}';"
@@ -839,7 +959,7 @@ function renderMemberCard(m) {
             </div>
             <h2 class="text-lg font-bold text-stone-800 mb-1 text-center">${highlightedName}</h2>
             <p class="text-[10px] text-stone-500 mb-2 text-center">${highlightedPosition}</p>
-            <span class="bg-tag px-2 py-0.5 rounded-full text-[10px] font-bold text-center">
+            <span class="bg-tag ${groupTagClass} px-2 py-0.5 rounded-full text-[10px] font-bold text-center">
                 ${escapeHtml(m.group)}
             </span>
             <p class="text-stone-500 text-xs italic mt-2 text-center">

@@ -190,6 +190,12 @@ const Modal = (() => {
         const modal = getModal();
         if (!modal) {
             console.warn(`Modal element with id "${IDS.MODAL}" not found`);
+        } else {
+            // Click on the backdrop (outside modal content) closes the modal
+            // Bấm vào vùng nền (ngoài nội dung modal) sẽ đóng modal
+            modal.addEventListener("click", (e) => {
+                if (e.target === modal) close();
+            });
         }
     };
 
@@ -211,3 +217,101 @@ const Modal = (() => {
 // Expose global functions for HTML onclick / Tiếp xúc hàm toàn cục cho onclick HTML
 const openModal = () => Modal.open();
 const closeModal = () => Modal.close();
+
+/**
+ * Events Modal / Modal Sự Kiện Lớp
+ * Displays the class events list (lunar calendar) in a read-only modal
+ * Hiển thị danh sách sự kiện của lớp (âm lịch) trong modal chỉ xem
+ */
+const EventsModal = (() => {
+    const MODAL_ID = "eventsModal";
+    const LIST_ID = "events-list";
+
+    /**
+     * Get modal element / Lấy phần tử modal
+     */
+    const getModal = () => document.getElementById(MODAL_ID);
+
+    /**
+     * Get events list container / Lấy phần tử chứa danh sách sự kiện
+     */
+    const getList = () => document.getElementById(LIST_ID);
+
+    /**
+     * Render the events list from Constant.CLASS_EVENTS, once only
+     * Lunar dates are converted to solar dates for the current year
+     * Dựng danh sách sự kiện từ Constant.CLASS_EVENTS, chỉ dựng một lần
+     * Ngày âm được quy đổi sang ngày dương theo năm hiện tại
+     */
+    const renderList = () => {
+        const list = getList();
+        if (!list || list.childElementCount > 0) return;
+
+        const currentYear = new Date().getFullYear(); // Solar year used for conversion / Năm dương lịch dùng để quy đổi
+
+        Constant.CLASS_EVENTS.forEach((event) => {
+            const [lunarDay, lunarMonth] = event.date.split("/").map(Number);
+            const solar = LunarCalendar.lunarToSolar(lunarDay, lunarMonth, currentYear);
+
+            const row = document.createElement("div");
+            row.className = "event-row";
+            row.innerHTML = `
+                <span class="event-date">${event.date}</span>
+                <div class="event-info">
+                    <span class="event-name">${event.name}</span>
+                    ${solar.day ? `<span class="event-solar">Dương lịch: ${solar.day}/${solar.month}/${solar.year}</span>` : ""}
+                </div>
+            `;
+            list.appendChild(row);
+        });
+    };
+
+    /**
+     * Open the events modal / Mở modal sự kiện
+     */
+    const open = () => {
+        const modal = getModal();
+        if (!modal) {
+            console.error(`Modal element with id "${MODAL_ID}" not found`);
+            return;
+        }
+
+        renderList();
+        modal.classList.add("active");
+        document.body.style.overflow = "hidden";
+    };
+
+    /**
+     * Close the events modal / Đóng modal sự kiện
+     */
+    const close = () => {
+        const modal = getModal();
+        if (!modal) return;
+
+        modal.classList.remove("active");
+        document.body.style.overflow = "auto";
+    };
+
+    // Close on Escape key / Đóng khi nhấn phím Escape
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") close();
+    });
+
+    // Click on the backdrop (outside modal content) closes the modal
+    // Bấm vào vùng nền (ngoài nội dung modal) sẽ đóng modal
+    const modalEl = getModal();
+    if (modalEl) {
+        modalEl.addEventListener("click", (e) => {
+            if (e.target === modalEl) close();
+        });
+    }
+
+    return Object.freeze({
+        open,
+        close,
+    });
+})();
+
+// Expose global functions for HTML onclick / Tiếp xúc hàm toàn cục cho onclick HTML
+const openEventsModal = () => EventsModal.open();
+const closeEventsModal = () => EventsModal.close();
