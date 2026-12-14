@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11",
+  "generatedAt": "2026-12-12",
   "source": "data.xlsx",
   "count": 408,
   "members": [
@@ -79,7 +79,7 @@
       "id": "7",
       "fullName": "Nguyễn Thị Nhật Anh",
       "name": "Anh",
-      "nickName": "",
+      "nickName": "Na",
       "position": "Trưởng Ban Trang Trí",
       "group": "Chánh Tâm Nhỏ",
       "year": "2024",
@@ -115,7 +115,7 @@
       "id": "10",
       "fullName": "Trần Thị Xuân Diệu",
       "name": "Diệu",
-      "nickName": "",
+      "nickName": "Dịu",
       "position": "Ban Chấp Hành",
       "group": "Chánh Tâm Nhỏ",
       "year": "2024",
@@ -127,7 +127,7 @@
       "id": "11",
       "fullName": "Phạm Đức Định",
       "name": "Định",
-      "nickName": "",
+      "nickName": "Jackey",
       "position": "Ban Chấp Hành",
       "group": "Tâm An",
       "year": "2024",

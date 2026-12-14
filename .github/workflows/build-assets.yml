@@ -35,8 +35,9 @@ jobs:
       # Tailwind CSS tĩnh thay cho script CDN ~350KB
       - name: Build Tailwind CSS
         run: |
-          npm install tailwindcss@3.4.17 --no-save
-          npx tailwindcss -c tailwind.config.js -i tailwind.input.css -o assets/styles/tailwind.css --minify
+          curl -sL -o /tmp/tailwindcss https://github.com/tailwindlabs/tailwindcss/releases/download/v3.4.17/tailwindcss-linux-x64
+          chmod +x /tmp/tailwindcss
+          /tmp/tailwindcss -c tailwind.config.js -i tailwind.input.css -o assets/styles/tailwind.css --minify
 
       # Commit only when built files actually changed
       # Chỉ commit khi file build thực sự thay đổi
@@ -48,6 +49,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes - skip commit / Không có thay đổi - bỏ qua"
           else
-            git commit -m "auto: rebuild data.json + tailwind.css"
+            git commit -m "auto: rebuild data.json + tailwind.css [skip ci]"
             git push
           fi
